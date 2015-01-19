@@ -4,7 +4,9 @@ Plotarithmic is a very specific jQuery based graphing library.  While there exis
 
 I designed it to be as simple as possible, with an interface similar to Flot to make for an easy understanding and transition.  Here is as an example setup I created to demonstrate a graph:
 
+![](http://ericbram.net/PlotExample/examples.png)
 
+Below is the HTML and Javascript used to create the image above, which can be found at [My Website](http://ericbram.net/PlotExample/)
 
 	<script type="text/javascript" src="BackgroundDrawer.js"></script>
 	<script type="text/javascript" src="DataFormatter.js"></script>
