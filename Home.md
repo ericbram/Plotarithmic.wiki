@@ -6,7 +6,7 @@ I designed it to be as simple as possible, with an interface similar to Flot to 
 
 ![](http://ericbram.net/PlotExample/examples.png)
 
-Below is the HTML and Javascript used to create the image above, which can be found at [My Website](http://ericbram.net/PlotExample/)
+Below is the HTML and Javascript used to create the image above, which can be found at [My Website](http://ericbram.net/PlotExample/).
 
 	<script type="text/javascript" src="BackgroundDrawer.js"></script>
 	<script type="text/javascript" src="DataFormatter.js"></script>
